@@ -11,18 +11,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS CDN with configuration -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind CSS Local Bundle with configuration -->
+    <script src="/js/vendor/tailwindcss.js"></script>
     <script src="/js/tailwind-config.js"></script>
 
     <!-- FontAwesome for standard icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Chart.js for Mobile-First Admin Analytics -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Chart.js Local Bundle -->
+    <script src="/js/vendor/chart.umd.min.js"></script>
 
-    <!-- HTML5-QRCode Scanner for Web Camera Barcode/QR Scanning -->
-    <script src="https://unpkg.com/html5-qrcode"></script>
+    <!-- HTML5-QRCode Scanner Local Bundle -->
+    <script src="/js/vendor/html5-qrcode.min.js"></script>
 
     <style>
         /* Custom scrollbar */
