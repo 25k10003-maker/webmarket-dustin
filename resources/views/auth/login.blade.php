@@ -18,7 +18,7 @@
 
     <div class="mt-8 sm:mx-auto sm:w-full sm:max-w-md px-4">
         <div class="bg-white py-8 px-6 shadow-2xl rounded-2xl sm:px-10 border border-slate-100">
-            
+
             @if(session('error'))
                 <div class="mb-4 bg-red-50 border-l-4 border-red-500 p-4 rounded text-sm text-red-700 flex items-center">
                     <i class="fa-solid fa-triangle-exclamation mr-2 text-red-500"></i>
@@ -93,17 +93,17 @@
                     Akses Cepat Demo Role (1-Klik)
                 </p>
                 <div class="grid grid-cols-3 gap-2">
-                    <button type="button" onclick="setDemo('kasir@retail.com')"
+                    <button type="button" data-demo-email="kasir@retail.com"
                             class="p-2.5 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-xl text-center text-xs font-semibold text-emerald-800 transition hover:shadow">
                         <i class="fa-solid fa-cash-register block text-base mb-1 text-emerald-600"></i>
                         UKasir
                     </button>
-                    <button type="button" onclick="setDemo('gudang@retail.com')"
+                    <button type="button" data-demo-email="gudang@retail.com"
                             class="p-2.5 bg-amber-50 hover:bg-amber-100 border border-amber-200 rounded-xl text-center text-xs font-semibold text-amber-800 transition hover:shadow">
                         <i class="fa-solid fa-boxes-stacked block text-base mb-1 text-amber-600"></i>
                         UGudang
                     </button>
-                    <button type="button" onclick="setDemo('admin@retail.com')"
+                    <button type="button" data-demo-email="admin@retail.com"
                             class="p-2.5 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 rounded-xl text-center text-xs font-semibold text-indigo-800 transition hover:shadow">
                         <i class="fa-solid fa-chart-pie block text-base mb-1 text-indigo-600"></i>
                         UAdmin
@@ -115,11 +115,6 @@
     </div>
 </div>
 
-<script>
-    function setDemo(email) {
-        document.getElementById('email').value = email;
-        document.getElementById('password').value = 'password123';
-    }
-</script>
+<script src="/js/login.js" defer></script>
 @endsection
 
